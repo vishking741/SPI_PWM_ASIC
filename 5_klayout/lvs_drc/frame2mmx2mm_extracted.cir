@@ -1,0 +1,139 @@
+* Extracted by KLayout
+
+* cell frame2mmx2mm
+* pin VDD
+* pin PAD1_IN
+* pin PAD2_OUT
+* pin PAD4_OUT
+* pin PAD6_OUT
+* pin PAD8_OUT
+* pin PAD10_OUT
+* pin PAD12_OUT
+* pin PAD11
+* pin PAD5
+* pin PAD6
+* pin PAD10
+* pin PAD9
+* pin PAD8
+* pin PAD7
+* pin PAD4
+* pin PAD3
+* pin PAD1
+* pin PAD2
+* pin PAD12
+* pin GROUND
+.SUBCKT frame2mmx2mm VDD PAD1_IN PAD2_OUT PAD4_OUT PAD6_OUT PAD8_OUT PAD10_OUT
++ PAD12_OUT PAD11 PAD5 PAD6 PAD10 PAD9 PAD8 PAD7 PAD4 PAD3 PAD1 PAD2 PAD12
++ GROUND
+* cell instance $1 m135 *1 304.9,1605.8
+X$1 VDD PAD11 GROUND ASPAD00
+* cell instance $2 m135 *1 304.9,1201.2
+X$2 GROUND PVSS01
+* cell instance $3 m135 *1 304.9,851.2
+X$3 VDD GROUND PVDD01
+* cell instance $4 m0 *1 700.95,304.9
+X$4 VDD PAD2 PAD2_OUT GROUND SPAD00
+* cell instance $5 m0 *1 350.95,304.9
+X$5 VDD PAD1 PAD1_IN GROUND IPAD00
+* cell instance $6 m0 *1 1400.95,304.9
+X$6 VDD PAD4 PAD4_OUT GROUND SPAD00
+* cell instance $7 r270 *1 1695.1,1605.8
+X$7 VDD PAD6 PAD6_OUT GROUND SPAD00
+* cell instance $8 r90 *1 304.9,350.95
+X$8 VDD PAD12 PAD12_OUT GROUND SPAD00
+* cell instance $9 r0 *1 350.95,1695.1
+X$9 VDD PAD10 PAD10_OUT GROUND SPAD00
+* cell instance $10 r0 *1 1050.95,1695.1
+X$10 VDD PAD8 PAD8_OUT GROUND SPAD00
+* cell instance $11 r270 *1 1695.1,1201.2
+X$11 VDD GROUND PVDD01
+* cell instance $12 r270 *1 1695.1,851.2
+X$12 GROUND PVSS01
+* cell instance $13 m45 *1 1695.1,350.95
+X$13 VDD PAD5 GROUND ASPAD00
+* cell instance $14 m0 *1 1050.95,304.9
+X$14 VDD PAD3 GROUND ASPAD00
+* cell instance $15 r0 *1 1400.95,1695.1
+X$15 VDD PAD7 GROUND ASPAD00
+* cell instance $16 r0 *1 700.95,1695.1
+X$16 VDD PAD9 GROUND ASPAD00
+.ENDS frame2mmx2mm
+
+* cell IPAD00
+* pin VDD
+* pin PADIN
+* pin OUT1
+* pin GROUND
+.SUBCKT IPAD00 VDD PADIN OUT1 GROUND
+* device instance $1 r0 *1 195.65,174.85 N
+M$1 GROUND \$4 \$6 GROUND N L=0.8U W=2.2U AS=7.86P AD=13.455P PS=11.4U PD=12.3U
+* device instance $2 r0 *1 199.85,178.2 N
+M$2 OUT1 \$6 GROUND GROUND N L=0.8U W=8.9U AS=13.455P AD=25.81P PS=12.3U
++ PD=23.6U
+* device instance $3 r0 *1 202.4,117.45 P
+M$3 \$6 \$4 VDD VDD P L=0.8U W=4.1U AS=36.985P AD=11.89P PS=28.2U PD=14U
+* device instance $4 r0 *1 206.6,118.7 P
+M$4 OUT1 \$6 VDD VDD P L=0.8U W=24.8U AS=36.985P AD=71.92P PS=28.2U PD=55.4U
+* device instance $5 r0 *1 134.6,156.55 RNW
+R$5 PADIN \$4 322.222222222 RNW
+* device instance $6 r0 *1 143.45,216.039 dndiffpsub
+D$6 GROUND \$4 dndiffpsub A=1412.537785P P=258.043U
+* device instance $8 r0 *1 64.554,178.875 dnwellpsub
+D$8 GROUND PADIN dnwellpsub A=17287.631034P P=547.145U
+* device instance $9 r0 *1 148.4,156.55 dnwellpsub
+D$9 GROUND \$7 dnwellpsub A=60.34P P=90.16U
+* device instance $10 r0 *1 173.15,123.25 dpdiffnwell
+D$10 \$4 VDD dpdiffnwell A=362.802737P P=78.24U
+* device instance $11 r0 *1 173.15,184.25 dpdiffnwell
+D$11 PADIN VDD dpdiffnwell A=1258.756978P P=206.178U
+.ENDS IPAD00
+
+* cell SPAD00
+* pin VDD
+* pin PADIN
+* pin OUT1
+* pin GROUND
+.SUBCKT SPAD00 VDD PADIN OUT1 GROUND
+* device instance $1 r0 *1 134.6,156.55 RNW
+R$1 PADIN OUT1 322.222222222 RNW
+* device instance $2 r0 *1 143.45,216.039 dndiffpsub
+D$2 GROUND OUT1 dndiffpsub A=1412.537785P P=258.043U
+* device instance $4 r0 *1 64.554,178.875 dnwellpsub
+D$4 GROUND PADIN dnwellpsub A=17287.631034P P=547.145U
+* device instance $5 r0 *1 173.15,123.25 dpdiffnwell
+D$5 OUT1 VDD dpdiffnwell A=362.802737P P=78.24U
+* device instance $6 r0 *1 173.15,184.25 dpdiffnwell
+D$6 PADIN VDD dpdiffnwell A=1258.756978P P=206.178U
+.ENDS SPAD00
+
+* cell PVDD01
+* pin VDD
+* pin GROUND
+.SUBCKT PVDD01 VDD GROUND
+* device instance $1 r0 *1 61.175,178.875 dnwellpsub
+D$1 GROUND VDD dnwellpsub A=15025.368637P P=492.952U
+.ENDS PVDD01
+
+* cell PVSS01
+* pin GROUND,PVSS01
+.SUBCKT PVSS01 GROUND|PVSS01
+* device instance $1 r0 *1 61.175,178.875 dnwellpsub
+D$1 GROUND|PVSS01 GROUND|PVSS01 dnwellpsub A=15025.429648P P=493.164U
+.ENDS PVSS01
+
+* cell ASPAD00
+* pin VDD
+* pin PADIN
+* pin GROUND
+.SUBCKT ASPAD00 VDD PADIN GROUND
+* device instance $1 r0 *1 134.6,156.55 RNW
+R$1 PADIN \$4 322.222222222 RNW
+* device instance $2 r0 *1 143.45,216.039 dndiffpsub
+D$2 GROUND \$4 dndiffpsub A=1412.537785P P=258.043U
+* device instance $4 r0 *1 64.554,178.875 dnwellpsub
+D$4 GROUND PADIN dnwellpsub A=17287.631034P P=547.145U
+* device instance $5 r0 *1 173.15,123.25 dpdiffnwell
+D$5 \$4 VDD dpdiffnwell A=362.802737P P=78.24U
+* device instance $6 r0 *1 173.15,184.25 dpdiffnwell
+D$6 PADIN VDD dpdiffnwell A=1258.756978P P=206.178U
+.ENDS ASPAD00

@@ -1,0 +1,60 @@
+Startpoint: _694_ (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: _695_ (rising edge-triggered flip-flop clocked by CLK)
+Path Group: CLK
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock CLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _694_/C (DFFL11)
+   1.97    1.97 ^ _694_/Q (DFFL11)
+   1.03    3.00 ^ _491_/OUT1 (AND200)
+   0.00    3.00 ^ _695_/D (DFFL11)
+           3.00   data arrival time
+
+   0.00    0.00   clock CLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _695_/C (DFFL11)
+   0.53    0.53   library hold time
+           0.53   data required time
+---------------------------------------------------------
+           0.53   data required time
+          -3.00   data arrival time
+---------------------------------------------------------
+           2.47   slack (MET)
+
+
+Startpoint: _699_ (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: _719_ (rising edge-triggered flip-flop clocked by CLK)
+Path Group: CLK
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock CLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _699_/C (DFFL11)
+   2.60    2.60 ^ _699_/QB (DFFL11)
+   2.30    4.90 v _501_/OUT1 (NOR200)
+   2.04    6.94 v _521_/OUT1 (OR2100)
+   3.46   10.40 v _539_/OUT1 (OR3100)
+   1.64   12.04 ^ _552_/OUT1 (MX2100)
+   0.84   12.88 v _553_/OUT1 (NOR200)
+   0.00   12.88 v _719_/D (DFFL11)
+          12.88   data arrival time
+
+ 100.00  100.00   clock CLK (rise edge)
+   0.00  100.00   clock network delay (ideal)
+   0.00  100.00   clock reconvergence pessimism
+         100.00 ^ _719_/C (DFFL11)
+  -0.90   99.10   library setup time
+          99.10   data required time
+---------------------------------------------------------
+          99.10   data required time
+         -12.88   data arrival time
+---------------------------------------------------------
+          86.22   slack (MET)
+
+

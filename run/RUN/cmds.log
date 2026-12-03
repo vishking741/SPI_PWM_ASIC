@@ -1,0 +1,38 @@
+Thu Nov 26 10:42:40 UTC 2026 - Executing "openroad -exit -no_init -python /openlane/scripts/odbpy/lefutil.py get_metal_layers -o /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/layers.list /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "/openlane/scripts/mergeLef.py -o /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/merged.nom.lef -i /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef {/home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/corner_cp8d.lef /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/pads_cp8d.lef /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/core_cp8d.lef} |& tee /dev/null"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "/openlane/scripts/mergeLef.py -o /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/merged.min.lef -i /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef {/home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/corner_cp8d.lef /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/pads_cp8d.lef /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/core_cp8d.lef} |& tee /dev/null"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "/openlane/scripts/mergeLef.py -o /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/merged.max.lef -i /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef {/home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/corner_cp8d.lef /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/pads_cp8d.lef /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/core_cp8d.lef} |& tee /dev/null"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "python3 /openlane/scripts/mergeLib.py --output /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/synthesis/merged.lib --name scl_cp8d_merged /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "python3 /openlane/scripts/libtrim.py --cell-file /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/synthesis/trimmed.lib.exclude.list --output /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/synthesis/trimmed.lib /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/synthesis/merged.lib"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "python3 /openlane/scripts/libtrim.py --cell-file /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/cts/cts.lib.exclude.list --output /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/cts/cts.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_typ.lib"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "python3 /openlane/scripts/libtrim.py --cell-file /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/cts/cts-fastest.lib.exclude.list --output /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/cts/cts-fastest.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_min.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_min.lib"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "python3 /openlane/scripts/libtrim.py --cell-file /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/cts/cts-slowest.lib.exclude.list --output /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/cts/cts-slowest.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_max.lib /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_pads_max.lib"
+
+Thu Nov 26 10:42:40 UTC 2026 - Executing "python3 /openlane/scripts/new_tracks.py -i /home/echiphub/OpenLaneUser/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/tracks.info -o /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/tmp/routing/config.tracks"
+
+Thu Nov 26 10:42:41 UTC 2026 - Executing "echo {OpenLane ff5509f65b17bfa4068d5336495ab1718987ff69} > /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/runs/RUN/OPENLANE_COMMIT"
+
+Thu Nov 26 10:42:52 UTC 2026 - Executing "yosys -c /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/yosys_script.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:42:52 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/floorplan_cp8d.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:42:52 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/pdn_cp8d.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:42:53 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/placement_cp8d.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:42:53 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/cts_cp8d.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:43:56 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/routing_cp8d.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:48:44 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/rcx_cp8d.tcl |& tee /dev/null /dev/null"
+
+Thu Nov 26 10:48:44 UTC 2026 - Executing "openroad -exit /home/echiphub/OpenLaneUser/designs/project_scl_cp8d/spi_pwm4_ss/3_src/run_sta.tcl |& tee /dev/null /dev/null"
+
